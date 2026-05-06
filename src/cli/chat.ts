@@ -46,7 +46,7 @@ function extractImagePath(raw: string): { userInput: string; imagePath?: string 
 
 function printBanner(): void {
   console.log(chalk.cyan("┌─────────────────────────────────┐"));
-  console.log(chalk.cyan("│") + chalk.bold.white("        The Lost Code            ") + chalk.cyan("│"));
+  console.log(chalk.cyan("│") + chalk.bold.white("        Hello there            ") + chalk.cyan("│"));
   console.log(chalk.cyan("└─────────────────────────────────┘"));
   console.log(chalk.dim('  "exit" to quit  •  "clear" to clear screen\n'));
 }
